@@ -1,5 +1,5 @@
 window.MARKET_BRIEF = {
-  "generatedAt": "2026-12-05T08:30:17.417Z",
+  "generatedAt": "2026-12-05T09:51:40.006Z",
   "reportDate": "12月5日",
   "updateTime": "08:52 HKT",
   "nextUpdateHour": 8,
@@ -12,7 +12,7 @@ window.MARKET_BRIEF = {
     "NASDAQ +0.24%",
     "HSI -1.86%",
     "SOX +1.91%",
-    "BTC -24.57%"
+    "BTC -25.43%"
   ],
   "signals": [
     {
@@ -90,15 +90,15 @@ window.MARKET_BRIEF = {
     "items": [
       {
         "name": "比特币",
-        "value": "44,970 美元，跌24.57%（-14,652 美元）"
+        "value": "44,459 美元，跌25.43%（-15,162 美元）"
       },
       {
         "name": "以太坊",
-        "value": "1,407 美元，跌15.31%（-254 美元）"
+        "value": "1,392 美元，跌16.20%（-269 美元）"
       },
       {
         "name": "BNB",
-        "value": "445 美元，跌21.22%（-120 美元）"
+        "value": "440 美元，跌22.07%（-125 美元）"
       },
       {
         "name": "Circle",
@@ -107,11 +107,11 @@ window.MARKET_BRIEF = {
       },
       {
         "name": "周期参考",
-        "value": "距 2024年4月 减半约 32 个月，距下次减半渐近，历史上的熊市筑底/分批吸筹阶段；BTC 现价较一年内高点（96,929 美元）回撤 53.61%",
+        "value": "距 2024年4月 减半约 32 个月，距下次减半渐近，历史上的熊市筑底/分批吸筹阶段；BTC 现价较一年内高点（96,929 美元）回撤 54.13%",
         "note": "四年减半周期是历史规律而非必然，ETF 时代节奏可能改变，仅供仓位节奏参考"
       }
     ],
-    "signal": "BTC、ETH、BNB 平均-20.37%，币圈大幅下挫：以控制风险为先，空仓观望不丢人，别急着接飞刀。"
+    "signal": "BTC、ETH、BNB 平均-21.23%，币圈大幅下挫：以控制风险为先，空仓观望不丢人，别急着接飞刀。"
   },
   "summary": "美股震荡走平0.07%，港股回落1.62%，半导体波动有限，非主导变量；操作上建议短期谨慎，控制仓位。",
   "sources": [
@@ -126,10 +126,10 @@ window.MARKET_BRIEF = {
   "rawQuotes": {
     "dow": {
       "symbol": "^DJI",
-      "price": 50760.8,
-      "change": -14.139999999999418,
-      "changePercent": -0.027848383474208767,
-      "marketTime": 1796418000
+      "price": 50760.79,
+      "change": -14.150000000001455,
+      "changePercent": -0.027868078229145037,
+      "marketTime": 1796420914
     },
     "sp500": {
       "symbol": "^GSPC",
@@ -203,24 +203,24 @@ window.MARKET_BRIEF = {
     },
     "btc": {
       "symbol": "BTC-USD",
-      "price": 44969.95,
-      "change": -14651.632000000005,
-      "changePercent": -24.574376439726144,
-      "marketTime": 1796459410
+      "price": 44459.39,
+      "change": -15162.192000000003,
+      "changePercent": -25.430710644343524,
+      "marketTime": 1796464294
     },
     "eth": {
       "symbol": "ETH-USD",
-      "price": 1407.24,
-      "change": -254.4131,
-      "changePercent": -15.310843159742547,
-      "marketTime": 1796459413
+      "price": 1392.42,
+      "change": -269.2330999999999,
+      "changePercent": -16.20272606839538,
+      "marketTime": 1796464293
     },
     "bnb": {
       "symbol": "BNB-USD",
-      "price": 445.15,
-      "change": -119.93610000000001,
-      "changePercent": -21.224393946338445,
-      "marketTime": 1796459403
+      "price": 440.39,
+      "change": -124.6961,
+      "changePercent": -22.06674345732447,
+      "marketTime": 1796464254
     },
     "crcl": {
       "symbol": "CRCL",
