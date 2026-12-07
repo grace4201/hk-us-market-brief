@@ -1,5 +1,5 @@
 window.MARKET_BRIEF = {
-  "generatedAt": "2026-12-07T09:02:33.080Z",
+  "generatedAt": "2026-12-07T10:34:21.036Z",
   "reportDate": "12月7日",
   "updateTime": "08:52 HKT",
   "nextUpdateHour": 8,
@@ -12,7 +12,7 @@ window.MARKET_BRIEF = {
     "NASDAQ +0.24%",
     "HSI -2.40%",
     "SOX +1.91%",
-    "BTC -8.04%"
+    "BTC -9.39%"
   ],
   "signals": [
     {
@@ -90,15 +90,15 @@ window.MARKET_BRIEF = {
     "items": [
       {
         "name": "比特币",
-        "value": "48,518 美元，跌8.04%（-4,243 美元）"
+        "value": "47,806 美元，跌9.39%（-4,955 美元）"
       },
       {
         "name": "以太坊",
-        "value": "1,505 美元，跌6.58%（-106 美元）"
+        "value": "1,489 美元，跌7.58%（-122 美元）"
       },
       {
         "name": "BNB",
-        "value": "467 美元，跌10.04%（-52 美元）"
+        "value": "461 美元，跌11.35%（-59 美元）"
       },
       {
         "name": "Circle",
@@ -107,11 +107,11 @@ window.MARKET_BRIEF = {
       },
       {
         "name": "周期参考",
-        "value": "距 2024年4月 减半约 32 个月，距下次减半渐近，历史上的熊市筑底/分批吸筹阶段；BTC 现价较一年内高点（96,929 美元）回撤 49.94%",
+        "value": "距 2024年4月 减半约 32 个月，距下次减半渐近，历史上的熊市筑底/分批吸筹阶段；BTC 现价较一年内高点（96,929 美元）回撤 50.68%",
         "note": "四年减半周期是历史规律而非必然，ETF 时代节奏可能改变，仅供仓位节奏参考"
       }
     ],
-    "signal": "BTC、ETH、BNB 平均-8.22%，币圈大幅下挫：以控制风险为先，空仓观望不丢人，别急着接飞刀。"
+    "signal": "BTC、ETH、BNB 平均-9.44%，币圈大幅下挫：以控制风险为先，空仓观望不丢人，别急着接飞刀。"
   },
   "summary": "美股震荡走平0.07%，港股震荡走平0.73%，半导体波动有限，非主导变量；操作上建议短期谨慎，控制仓位。",
   "sources": [
@@ -203,24 +203,24 @@ window.MARKET_BRIEF = {
     },
     "btc": {
       "symbol": "BTC-USD",
-      "price": 48518,
-      "change": -4242.889999999999,
-      "changePercent": -8.041733185319655,
-      "marketTime": 1796634145
+      "price": 47805.72,
+      "change": -4955.169999999998,
+      "changePercent": -9.391748319636,
+      "marketTime": 1796639657
     },
     "eth": {
       "symbol": "ETH-USD",
-      "price": 1504.89,
-      "change": -106.06499999999983,
-      "changePercent": -6.583982792815431,
-      "marketTime": 1796634146
+      "price": 1488.82,
+      "change": -122.13499999999999,
+      "changePercent": -7.581527727341856,
+      "marketTime": 1796639657
     },
     "bnb": {
       "symbol": "BNB-USD",
-      "price": 467.37,
-      "change": -52.168699999999944,
-      "changePercent": -10.04135014388725,
-      "marketTime": 1796634140
+      "price": 460.58,
+      "change": -58.958699999999965,
+      "changePercent": -11.348278771148323,
+      "marketTime": 1796639657
     },
     "crcl": {
       "symbol": "CRCL",
