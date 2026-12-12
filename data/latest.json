@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T15:06:59.687Z",
-  "reportDate": "12月12日",
+  "generatedAt": "2026-12-12T16:06:36.026Z",
+  "reportDate": "12月13日",
   "updateTime": "08:52 HKT",
   "nextUpdateHour": 8,
   "nextUpdateMinute": 52,
@@ -90,11 +90,11 @@
     "items": [
       {
         "name": "比特币",
-        "value": "48,129 美元，涨1.76%（+831 美元）"
+        "value": "48,130 美元，涨1.76%（+833 美元）"
       },
       {
         "name": "以太坊",
-        "value": "1,474 美元，涨3.19%（+46 美元）"
+        "value": "1,472 美元，涨3.02%（+43 美元）"
       },
       {
         "name": "BNB",
@@ -111,7 +111,7 @@
         "note": "四年减半周期是历史规律而非必然，ETF 时代节奏可能改变，仅供仓位节奏参考"
       }
     ],
-    "signal": "BTC、ETH、BNB 平均+2.12%，币圈明显走强：持有为主，新仓分批建、控制杠杆，跌破短期支撑再考虑减仓。"
+    "signal": "BTC、ETH、BNB 平均+2.07%，币圈明显走强：持有为主，新仓分批建、控制杠杆，跌破短期支撑再考虑减仓。"
   },
   "summary": "美股大跌3.04%，港股震荡走平0.06%，半导体重挫仍是主导风险；操作上建议短期谨慎，控制仓位。",
   "sources": [
@@ -203,24 +203,24 @@
     },
     "btc": {
       "symbol": "BTC-USD",
-      "price": 48128.51,
-      "change": 830.9900000000052,
-      "changePercent": 1.7569420130273325,
-      "marketTime": 1797088014
+      "price": 48130.12,
+      "change": 832.6000000000058,
+      "changePercent": 1.7603459969994324,
+      "marketTime": 1797091591
     },
     "eth": {
       "symbol": "ETH-USD",
-      "price": 1474.46,
-      "change": 45.628600000000006,
-      "changePercent": 3.193420861271666,
-      "marketTime": 1797088015
+      "price": 1472.03,
+      "change": 43.19859999999994,
+      "changePercent": 3.0233518104375325,
+      "marketTime": 1797091591
     },
     "bnb": {
       "symbol": "BNB-USD",
       "price": 452.33,
       "change": 6.31074000000001,
       "changePercent": 1.4149030245913619,
-      "marketTime": 1797088009
+      "marketTime": 1797091582
     },
     "crcl": {
       "symbol": "CRCL",
